@@ -1,6 +1,6 @@
 # prompt-translate
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
 [![GitHub stars](https://img.shields.io/github/stars/am5188/prompt-translate)](https://github.com/am5188/prompt-translate/stargazers)
 
 把模糊、口语化的中文需求，翻译成可复制粘贴给任何 AI 客户端执行的**结构化 Prompt**。
@@ -152,4 +152,6 @@ mkdir -p ~/.hermes/skills/productivity/prompt-translate && curl -fsSL -o ~/.herm
 - 验收标准必须可验证，交付前逐条自检
 - 用 harness 自带模型即可，专用小模型（HF 上全是玩具级）不值得引入
 
-MIT License。
+## 许可
+
+本项目采用 [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE) 许可。
